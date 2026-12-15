@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geonhui Han</title>
+<meta name="claude:search" content="An academic CV web page and personal homepage for a graduate researcher in machine learning for medical imaging. A portrait, contact links and a colour-coded timeline of education, labs and projects open the page, followed by publications with large venue labels, research experience, education, projects, patent applications and skills. Dark navy layout with heat-map colours running from blue to red over time. Also called an online resume or academic website.">
+<meta name="description" content="Geonhui Han, M.S. student at Yonsei University, Medical Artificial Intelligence Laboratory. Research interests: test-time adaptation, domain adaptation and diffusion inverse problems.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Geonhui Han">
+<meta property="og:description" content="M.S. student at Yonsei University, Medical Artificial Intelligence Laboratory. Publications, research experience, projects and CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111c47;--ink:#eef1fb;--mute:#a9b1d6;--line:rgba(238,241,251,.14);--hi:#f7e463;--d:"Red Hat Display","Pretendard Variable",Pretendard,system-ui,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text","Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+:lang(ko){word-break:keep-all}
+h1,h2,h3{font-family:var(--d);line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,44px);font-weight:800;letter-spacing:-.01em;margin-bottom:clamp(16px,2.6vw,28px)}
+p,figure{margin:0}img{max-width:100%}
+a{color:inherit;text-decoration-color:rgba(238,241,251,.4);text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--hi);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.alt{background:var(--bg2)}
+.when,.k{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}.scroll a{flex:none}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.band{display:flex;align-items:center;gap:16px;padding-block:6px;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .me{flex:none;font:800 17px/1 var(--d);text-decoration:none;padding:14px 0}
+nav .scroll{display:flex;gap:2px;margin-left:auto;scrollbar-width:none}
+nav .scroll a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:var(--mute);text-decoration:none;white-space:nowrap}
+nav .scroll a:hover{color:var(--ink);background:rgba(238,241,251,.07)}
+.cvn{flex:none;display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.cvn:hover{background:#fff}
+@media(min-width:900px){nav.band{position:sticky;top:0;z-index:5}}
+</style>
+<nav class=band aria-label="Sections">
+  <a class=me href="#top">Geonhui Han</a>
+  <div class=scroll>
+    <a href="#s-pub">Publications</a>
+    <a href="#s-res">Education &amp; research</a>
+    <a href="#s-prj">Projects</a>
+    <a href="#s-more">Patents &amp; skills</a>
+  </div>
+  <a class=cvn href="CV.pdf" download="Geonhui_Han_CV.pdf" data-cv hidden>CV (PDF)</a>
+</nav>
+
+<style>
+.top{display:grid;gap:clamp(32px,4vw,56px)}
+@media(min-width:1100px){.top{grid-template-columns:minmax(0,23rem) minmax(0,1fr);align-items:center}}
+.ph{display:block;width:104px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 16px 32px -16px #000}
+h1{margin-top:22px;font-size:clamp(42px,6vw,52px);font-weight:800;letter-spacing:-.015em}
+.aff{margin-top:12px;font-size:18px;line-height:1.45}
+.aff span{color:var(--mute)}
+.int{margin-top:20px}
+.int ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.int li{padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(238,241,251,.05);font-size:15px}
+.links{list-style:none;margin:22px 0 0;padding:0}
+.links li{display:flex;align-items:center;gap:12px;min-height:48px;border-top:1px solid var(--line)}
+.links li:last-child{border-bottom:1px solid var(--line)}
+.links .k{flex:none;width:3.8em}
+.links a{overflow-wrap:anywhere;font-size:15px}
+.copy{flex:none;margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:rgba(238,241,251,.06);font-size:14px;cursor:pointer}
+.copy:hover{background:rgba(238,241,251,.13)}
+.copy .done,.copy.ok .idle{display:none}.copy.ok .done{display:inline}
+.cvb{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:20px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.cvb:hover{background:#fff}
+.cvb svg{width:18px;height:18px}
+.cap{margin-bottom:2px}
+.tl{position:relative;padding:28px 0 32px}
+.yrs{position:absolute;inset:28px 0 32px;pointer-events:none}
+.yrs span{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.yrs .nl{border-left-color:transparent}
+.yrs i{position:absolute;bottom:-25px;transform:translateX(-50%);font:500 13px/1 "Red Hat Text",sans-serif;font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.yrs .a i{transform:none}.yrs .z i{transform:translateX(-100%)}
+.now{position:absolute;top:0;bottom:32px;width:2px;margin-left:-1px;background:var(--ink);border-radius:2px}
+.now em{position:absolute;top:2px;right:8px;font:700 13px/1 "Red Hat Text",sans-serif;font-style:normal;white-space:nowrap}
+.row{position:relative;display:block;width:100%;padding:7px 0;border:0;background:none;text-align:left;cursor:pointer}
+.lab{display:block;font-size:14px;line-height:1.3;color:var(--mute)}
+.lab b{color:var(--ink);font-weight:700}
+.lab .r{display:inline-block}
+.row[data-r] .lab{text-align:right}
+.row:hover .lab b{text-decoration:underline;text-underline-offset:3px}
+.trk{position:relative;display:block;height:10px;margin-top:6px}
+.trk i{position:absolute;top:0;height:10px;border-radius:5px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 6px 14px -8px #000}
+.trk .fu{box-shadow:none}
+@media(max-width:600px){.yrs .odd i,.lab .r{display:none}}
+</style>
+<header id=top class=band>
+  <div class="wrap top">
+    <div>
+      <img class=ph src="data:image/jpeg;base64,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" alt="Portrait of Geonhui Han" width=104 height=139>
+      <h1>Geonhui Han</h1>
+      <p class=aff>M.S. student at Yonsei University<br><span>Medical Artificial Intelligence Laboratory</span></p>
+      <div class=int>
+        <p class=k>Research interests</p>
+        <ul><li>Domain Adaptation</li><li>Test-Time Adaptation (TTA)</li><li>Diffusion Inverse Problems</li></ul>
+      </div>
+      <ul class=links>
+        <li><span class=k>Email</span><a id=mail href="mailto:gksrjsgml0607@gmail.com">gksrjsgml0607@gmail.com</a><button type=button id=copy class=copy data-v="gksrjsgml0607@gmail.com"><span class=idle>Copy</span><span class=done>Copied</span></button></li>
+        <li><span class=k>GitHub</span><a href="https://github.com/machineHan">github.com/machineHan</a></li>
+      </ul>
+      <a class=cvb href="CV.pdf" download="Geonhui_Han_CV.pdf" data-cv hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download CV (PDF)</a>
+    </div>
+    <figure class=tlw>
+      <figcaption id=tl-cap class="k cap">Education, research and projects since 2019 · select a bar to jump to it</figcaption>
+      <div id=tl class=tl role=group aria-labelledby=tl-cap></div>
+    </figure>
+  </div>
+</header>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(16px,2.6vw,28px)}
+.hd h2{margin:0}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{display:grid;gap:8px 36px;padding:24px 0;border-top:1px solid var(--line)}
+@media(min-width:760px){.pub{grid-template-columns:13rem minmax(0,1fr)}}
+.ven{font:800 clamp(26px,3vw,32px)/1.05 var(--d);letter-spacing:-.01em}
+@media(min-width:760px){.ven span{display:block}}
+.ven::before{content:"";display:inline-block;width:12px;height:12px;margin-right:10px;border-radius:3px;background:var(--c,var(--hi));vertical-align:.12em}
+.pub h3{font-size:clamp(19px,2vw,22px);line-height:1.3;font-weight:700}
+.au{margin-top:8px;color:var(--mute)}
+.au b{color:var(--ink);font-weight:700}
+</style>
+<section id=s-pub class="band alt" tabindex=-1 aria-labelledby=h-pub>
+  <div class=wrap>
+    <div class=hd><h2 id=h-pub>Publications</h2><p class=k><sup>∗</sup> Equal contribution</p></div>
+    <ol class=pubs>
+      <li class=pub data-y=2025>
+        <p class=ven>NeurIPS <span>2025</span></p>
+        <div><h3>Buffer Layers for Test-Time Adaptation</h3><p class=au>Hyeongyu Kim<sup>∗</sup>, <b>Geonhui Han</b><sup>∗</sup>, Dosik Hwang</p></div>
+      </li>
+      <li class=pub data-y=2026>
+        <p class=ven>CVPR <span>2026</span></p>
+        <div><h3>AcTTA: Rethinking Test-Time Adaptation via Dynamic Activation</h3><p class=au>Hyeongyu Kim<sup>∗</sup>, <b>Geonhui Han</b><sup>∗</sup>, Dosik Hwang</p></div>
+      </li>
+      <li class=pub data-y=2026>
+        <p class=ven lang=ko>한국CDE학회 <span>2026</span></p>
+        <div><h3>Digital Twin–Driven Domain-Randomized Policy Learning for Peg Block Lift in the Operation Room</h3><p class=au>Hyeongyu Kim, <b>Geonhui Han</b>, Dosik Hwang, Deukhee Lee</p></div>
+      </li>
+      <li class=pub data-y=2026>
+        <p class=ven>NeurIPS <span>2026</span></p>
+        <div><h3>MIRA: Mutual Information Guided Calibration for Reliable Test-Time Adaptation</h3><p class=au>Hyeongyu Kim<sup>∗</sup>, Mingyeong Jang<sup>∗</sup>, Youngjun Song, <b>Geonhui Han</b>, Dosik Hwang</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.two{display:grid;gap:40px 56px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ent{list-style:none;margin:0;padding:0}
+.ent li{padding:16px 0;border-top:1px solid var(--line)}
+.ent h3{margin-top:4px;font-size:20px;line-height:1.25;font-weight:700}
+.ent p+p{margin-top:2px}
+.meta{font-size:15px;color:var(--mute)}
+[data-s] .tl-a::before{content:"";display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:var(--c,var(--mute));vertical-align:.1em}
+</style>
+<section id=s-res class=band tabindex=-1 aria-label="Education and research experience">
+  <div class="wrap two">
+    <div>
+      <h2>Education</h2>
+      <ol class=ent>
+        <li id=e1 tabindex=-1 data-s=2019-03 data-e=2025-02><p class=when>Mar. 2019 – Feb. 2025</p><h3 class=tl-a>Inha University</h3><p class=tl-b>B.S. in Computer Science and Engineering</p><p class=meta>GPA: 3.94/4.5 · Advisor: Prof. Sun Woo Lee</p></li>
+        <li id=e2 tabindex=-1 data-s=2025-03 data-e=""><p class=when>Mar. 2025 – Present</p><h3 class=tl-a>Yonsei University</h3><p class=tl-b>M.S. in Electrical and Electronic Engineering</p><p class=meta>GPA: 3.79/4.3 · Advisor: Prof. Do Sik Hwang</p></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Research experience</h2>
+      <ol class=ent>
+        <li id=r1 tabindex=-1 data-s=2023-07 data-e=2024-02><p class=when>Jul. 2023 – Feb. 2024</p><h3 class=tl-a>Large Machine Learning System Lab</h3><p class=tl-b>Research Student</p><p class=meta>Advisor: Prof. Sun Woo Lee</p></li>
+        <li id=r2 tabindex=-1 data-s=2024-06 data-e=2024-08><p class=when>Jun. 2024 – Aug. 2024</p><h3 class=tl-a>Quantitative Imaging &amp; Informatics Laboratory</h3><p class=tl-b>Research Student</p><p class=meta>Advisor: Prof. JinTae Kwak</p></li>
+        <li id=r3 tabindex=-1 data-s=2024-09 data-e=""><p class=when>Sep. 2024 – Present</p><h3 class=tl-a>Medical Artificial Intelligence Laboratory</h3><p class=tl-b>Master Student</p><p class=meta>Advisor: Prof. Do Sik Hwang</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.prj{display:grid;gap:10px 36px;padding:28px 0;border-top:1px solid var(--line)}
+@media(min-width:900px){.prj{grid-template-columns:13rem minmax(0,1fr)}}
+.prj h3{font-size:clamp(21px,2.2vw,24px);line-height:1.2;font-weight:800}
+.tag{display:inline-flex;align-items:center;gap:7px;margin-top:8px;padding:3px 11px;border:1px solid var(--c,var(--hi));border-radius:999px;font-size:13px;font-weight:700}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--hi))}
+.kv{margin:14px 0 0;display:grid;gap:6px}
+.kv div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:12px}
+.kv dt{font-size:15px;color:var(--mute)}
+.kv dd{margin:0}
+@media(max-width:480px){.kv div{grid-template-columns:minmax(0,1fr);gap:0}}
+.prj ul{margin:14px 0 0;padding-left:1.15em;max-width:70ch}
+.prj li{margin:6px 0}
+</style>
+<section id=s-prj class="band alt" tabindex=-1 aria-labelledby=h-prj>
+  <div class=wrap>
+    <h2 id=h-prj>Projects</h2>
+    <article class=prj id=p1 tabindex=-1 data-s=2024-03 data-e=2024-07 data-k="Project">
+      <div><p class=when>Mar. 2024 – Jul. 2024</p></div>
+      <div>
+        <h3 class=tl-a>Speech Pathology Detection</h3>
+        <dl class=kv><div><dt>Role</dt><dd>Exploratory data analysis (EDA) and feature engineering</dd></div></dl>
+        <ul>
+          <li><b>Features:</b> Analyzed voice recordings as Mel-spectrograms and MFCCs.</li>
+          <li><b>EDA:</b> Analyzed the relationships between raw voice recordings and preprocessed Mel-spectrogram and MFCC representations.</li>
+          <li><b>Model Exploration:</b> Compared ML/AI approaches and selected models suited to the feature patterns identified through EDA.</li>
+        </ul>
+      </div>
+    </article>
+    <article class=prj id=p2 tabindex=-1 data-s=2024-07 data-e=2024-12 data-k="Project">
+      <div><p class=when>Jul. 2024 – Dec. 2024</p></div>
+      <div>
+        <h3 class=tl-a>Virtual Nail Art Fitting System</h3>
+        <dl class=kv><div><dt>Role</dt><dd>Segmentation model development and application integration</dd></div></dl>
+        <ul>
+          <li><b>Limited Data:</b> Used 52 labeled nail images and approximately 6,000 unlabeled hand images to address the shortage of segmentation labels.</li>
+          <li><b>Approach:</b> Pretrained the encoder through masked-image modeling, then fine-tuned the segmentation model on the labeled set.</li>
+          <li><b>Model Serving:</b> Served the trained model in the application.</li>
+        </ul>
+      </div>
+    </article>
+    <article class=prj id=p3 tabindex=-1 data-s=2025-10 data-e=2027-02 data-k="Project, in progress">
+      <div><p class=when>Oct. 2025 – Feb. 2027</p><span class=tag>In progress</span></div>
+      <div>
+        <h3 class=tl-a>Ultrasound Image Enhancement for Fetal Heart</h3>
+        <dl class=kv>
+          <div><dt>Organizations</dt><dd>Samsung Medison, Severance Hospital Department of Obstetrics and Gynecology</dd></div>
+          <div><dt>Role</dt><dd>Image enhancement model design and experimental evaluation</dd></div>
+        </dl>
+        <ul>
+          <li><b>Limited Data:</b> Paired high-quality 3D ground truth was unavailable, while high-quality reference data were primarily 2D ultrasound images.</li>
+          <li><b>Approach:</b> Learned a 2D diffusion prior and combined it with the observed 3D volume at inference time.</li>
+          <li><b>Actual Ultrasound Device:</b> Evaluated the model on an actual ultrasound device with an ultrasound imaging expert.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.three{display:grid;gap:40px 56px}
+@media(min-width:900px){.three{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.pat .t{font-size:17px;font-weight:700;line-height:1.5}
+.sk .kv{margin:0;gap:0}
+.sk .kv div{padding:14px 0;border-top:1px solid var(--line)}
+</style>
+<section id=s-more class=band tabindex=-1 aria-label="Patent applications and skills">
+  <div class="wrap three">
+    <div>
+      <h2>Patent applications</h2>
+      <ul class="ent pat">
+        <li><p class=t lang=ko>테스트 타임 적응을 위한 인공 신경망 장치 및 인공 신경망 연산 방법</p><p class=meta>Artificial neural network device and computation method for test-time adaptation</p><p class=when>Korean Patent Application (Filed)</p></li>
+        <li><p class=t lang=ko>활성화 함수의 동적 변조를 이용한 신경망 모델의 테스트 타임 적응 방법 및 장치</p><p class=meta>Method and apparatus for test-time adaptation of neural network models using dynamic modulation of activation functions</p><p class=when>Korean Patent Application (Filed)</p></li>
+      </ul>
+    </div>
+    <div class=sk>
+      <h2>Skills</h2>
+      <dl class=kv>
+        <div><dt>Programming</dt><dd>Python, C/C++, C#</dd></div>
+        <div><dt>Languages</dt><dd>Korean (Native), English (Intermediate, OPIc: IH)</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+footer.band{padding-block:26px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+@media print{
+@page{size:A4;margin:14mm}
+:root{color-scheme:light;--bg:#fff;--bg2:#fff;--ink:#111;--mute:#555;--line:#d6d9e2}
+body{font-size:10pt;line-height:1.45}
+nav,.tlw,.copy,.cvb,footer{display:none!important}
+.band{padding:0 0 12pt!important}
+.top{display:block}.ph{float:right;width:22mm}
+h1{margin-top:0;font-size:24pt}h2{font-size:14pt;margin-bottom:4pt}
+.ven{font-size:12pt}.pub,.prj{grid-template-columns:32mm minmax(0,1fr)!important;gap:2pt 12pt;padding:6pt 0}
+.pub h3,.ent h3,.prj h3{font-size:11pt}
+.two,.three{grid-template-columns:1fr 1fr!important;gap:10pt 24pt}
+.pub,.ent li,.prj{break-inside:avoid}
+a{text-decoration:none}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+<footer class=band><div class=wrap><span>Geonhui Han</span><span>Last updated December 2026</span></div></footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go=el=>{if(!el)return;el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});el.focus({preventScroll:true})};
+for(const a of document.querySelectorAll('nav a[href^="#"]'))a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href').slice(1);if(id==='top')scrollTo({top:0,behavior:reduce?'auto':'smooth'});else go(document.getElementById(id))});
+
+const cp=document.getElementById('copy');
+cp.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(cp.dataset.v);cp.classList.add('ok');setTimeout(()=>cp.classList.remove('ok'),1800)}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('mail'));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+});
+
+/* CV buttons appear only where CV.pdf sits beside this page (e.g. GitHub Pages) */
+fetch('CV.pdf',{method:'HEAD',cache:'no-store'}).then(r=>{
+  if(r.ok&&!/html/i.test(r.headers.get('content-type')||''))for(const el of document.querySelectorAll('[data-cv]'))el.hidden=false;
+}).catch(()=>{});
+
+const now=new Date();
+const num=s=>s.split('-').map(Number);
+const items=[...document.querySelectorAll('[data-s]')].map(el=>{
+  const [sy,sm]=num(el.dataset.s),e=el.dataset.e?num(el.dataset.e):null;
+  return {el,s:new Date(sy,sm-1,1),e:e?new Date(e[0],e[1],1):now};
+}).sort((a,b)=>a.s-b.s);
+const tl=document.getElementById('tl');
+if(items.length&&tl){
+  const y0=items[0].s.getFullYear(),t0=+new Date(y0,0,1),last=Math.max(+now,...items.map(i=>+i.e)),t1=t0+(last-t0)/0.975;
+  const pc=d=>Math.max(0,Math.min(100,(d-t0)/(t1-t0)*100));
+  const S=[[59,79,216],[79,193,198],[247,228,99],[232,69,44]];
+  const col=p=>{const x=Math.max(0,Math.min(1,p/100))*3,i=Math.min(2,Math.floor(x)),f=x-i;return 'rgb('+S[i].map((v,k)=>Math.round(v+(S[i+1][k]-v)*f)).join(',')+')'};
+  const grad=(a,b)=>{const st=[a];for(const k of [100/3,200/3])if(k>a&&k<b)st.push(k);st.push(b);return 'linear-gradient(90deg,'+st.map(p=>col(p)+' '+((p-a)/(b-a)*100).toFixed(1)+'%').join(',')+')'};
+  const n=pc(now),y1=new Date(t1).getFullYear();
+  let yrs='';
+  for(let y=y0;y<=y1;y++){
+    const p=pc(new Date(y,0,1));if(p>=100)break;
+    yrs+=`<span class="${p<4?'a':p>92?'z':''}${(y1-y)%2?' odd':''}${Math.abs(p-n)<2?' nl':''}" style="left:${p.toFixed(2)}%"><i>${y}</i></span>`;
+  }
+  const rows=items.map(it=>{
+    const a=pc(it.s),b=Math.max(pc(it.e),a+1.2),c=Math.min(b,n),L=a<50;
+    it.el.style.setProperty('--c',col(b));
+    const A=it.el.querySelector('.tl-a'),B=it.el.querySelector('.tl-b');
+    const pad=L?`padding-left:${a.toFixed(2)}%`:`padding-right:calc(${(100-c).toFixed(2)}% + 10px)`;
+    let bars=c>a?`<i style="left:${a.toFixed(2)}%;width:${(c-a).toFixed(2)}%;background:${grad(a,c)}"></i>`:'';
+    if(b>n+0.2){const f=Math.max(a,n);bars+=`<i class=fu style="left:${f.toFixed(2)}%;width:${(b-f).toFixed(2)}%;background:repeating-linear-gradient(90deg,${col(b)} 0 5px,transparent 5px 9px)"></i>`}
+    return `<button type=button class=row data-t="${it.el.id}"${L?'':' data-r'}><span class=lab style="${pad}"><b>${A?A.innerHTML:''}</b> <span class=r>· ${B?B.innerHTML:(it.el.dataset.k||'')}</span></span><span class=trk>${bars}</span></button>`;
+  }).join('');
+  tl.innerHTML=`<div class=yrs aria-hidden=true>${yrs}</div><b class=now style="left:${n.toFixed(2)}%" aria-hidden=true><em>Now</em></b>${rows}`;
+  for(const r of tl.querySelectorAll('.row'))r.addEventListener('click',()=>go(document.getElementById(r.dataset.t)));
+  for(const p of document.querySelectorAll('.pub[data-y]'))p.style.setProperty('--c',col(pc(new Date(+p.dataset.y,6,1))));
+}
+}
+</script>
+</body>
+</html>
